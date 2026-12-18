@@ -1,10 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-	  <TargetFramework>net10.0</TargetFramework>
+	  <TargetFramework>net11.0</TargetFramework>
 	  <AssemblyName>Vicgital.Core.Caching</AssemblyName>
 	  <PackageId>Vicgital.Core.Caching</PackageId>
-	  <Version>1.0.0</Version>
+	  <Version>11.0.0</Version>
 	  <Authors>Vicgital</Authors>
 	  <RepositoryUrl>https://github.com/vicgital/Vicgital.Core.Caching</RepositoryUrl>
 	  <RepositoryType>git</RepositoryType>

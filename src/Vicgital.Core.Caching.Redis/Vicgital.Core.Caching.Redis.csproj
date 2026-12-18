@@ -1,10 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-	  <TargetFramework>net10.0</TargetFramework>
+	  <TargetFramework>net11.0</TargetFramework>
 	  <AssemblyName>Vicgital.Core.Caching.Redis</AssemblyName>
 	  <PackageId>Vicgital.Core.Caching.Redis</PackageId>
-	  <Version>1.0.0</Version>
+	  <Version>11.0.0</Version>
 	  <Authors>Vicgital</Authors>
 	  <RepositoryUrl>https://github.com/vicgital/Vicgital.Core.Caching</RepositoryUrl>
 	  <RepositoryType>git</RepositoryType>
@@ -18,7 +18,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="StackExchange.Redis" Version="3.1.0" />
+    <PackageReference Include="StackExchange.Redis" Version="3.6.0" />
   </ItemGroup>
 
 </Project>

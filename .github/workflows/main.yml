@@ -30,3 +30,4 @@ jobs:
         with:
           startupProject: ${{ matrix.startupProject }}
           githubPublishPackageToken: ${{ secrets.GITHUB_TOKEN }}
+          dotnetVersion: '11.0.x'
